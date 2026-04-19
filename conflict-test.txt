@@ -1,1 +1,1 @@
-Line 1: edited by branch B
+Line 1: edited by branch A
